@@ -11,7 +11,6 @@
 ========================================= */
 
 const skills = [
-
   {
     number: "01",
     icon: "✧",
@@ -19,7 +18,6 @@ const skills = [
     title: "Creative Thinking",
     description: "Fresh ideas, creative solutions, and adaptable problem-solving."
   },
-
   {
     number: "02",
     icon: "♡",
@@ -27,7 +25,6 @@ const skills = [
     title: "Leadership & Teamwork",
     description: "Class and JRMRSP Treasurer experience, reliability, and team collaboration."
   },
-
   {
     number: "03",
     icon: "⌘",
@@ -35,7 +32,6 @@ const skills = [
     title: "Mechatronics & Coding",
     description: "Foundational electronics, mechanics, technical drawings, and basic programming."
   },
-
   {
     number: "04",
     icon: "✎",
@@ -43,7 +39,6 @@ const skills = [
     title: "Drawing & Animation",
     description: "Sketching, basic 2D animation, and creative visual layouts."
   }
-
 ];
 
 
@@ -53,35 +48,30 @@ const skills = [
 ========================================= */
 
 const achievements = [
-
   {
     date: "ELEMENTARY YEARS",
     title: "Creative Recognition",
     description: "Represented my school in drawing competitions early on.",
     symbol: "✎"
   },
-
   {
     date: "SENIOR HIGH SCHOOL",
     title: "Special Merit Award",
     description: "Earned a Special Merit Award in animation and programming.",
     symbol: "✧"
   },
-
   {
     date: "COLLEGE",
     title: "Table Tennis Gold Medalist",
     description: "Won Gold in Table Tennis during university intramurals.",
     symbol: "🏆"
   },
-
   {
     date: "2025–2026",
     title: "Leadership & Organization",
     description: "Served as Class Treasurer last year and now serves as Treasurer for JRMRSP.",
     symbol: "♡"
   }
-
 ];
 
 
@@ -91,29 +81,29 @@ const achievements = [
 
 const skillsGrid = document.getElementById("skills-grid");
 
-skills.forEach(skill => {
+if (skillsGrid) {
+  skills.forEach((skill) => {
+    const card = document.createElement("article");
 
-  const card = document.createElement("article");
+    card.className = "skill-card reveal";
 
-  card.className = "skill-card reveal";
+    card.innerHTML = `
+      <span class="skill-number">${skill.number}</span>
 
-  card.innerHTML = `
-        <span class="skill-number">${skill.number}</span>
+      <div class="skill-icon">
+        ${skill.icon}
+      </div>
 
-        <div class="skill-icon">
-            ${skill.icon}
-        </div>
-
-        <div class="skill-text">
-            <span class="skill-category">${skill.category}</span>
-            <h3>${skill.title}</h3>
-            <p>${skill.description}</p>
-        </div>
+      <div class="skill-text">
+        <span class="skill-category">${skill.category}</span>
+        <h3>${skill.title}</h3>
+        <p>${skill.description}</p>
+      </div>
     `;
 
-  skillsGrid.appendChild(card);
-
-});
+    skillsGrid.appendChild(card);
+  });
+}
 
 
 /* =========================================
@@ -122,31 +112,29 @@ skills.forEach(skill => {
 
 const timeline = document.getElementById("timeline");
 
-achievements.forEach(achievement => {
+if (timeline) {
+  achievements.forEach((achievement) => {
+    const item = document.createElement("article");
 
-  const item = document.createElement("article");
+    item.className = "timeline-item reveal";
 
-  item.className = "timeline-item reveal";
+    item.innerHTML = `
+      <div class="timeline-dot"></div>
 
-  item.innerHTML = `
-        <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-date">
+          ${achievement.date}
+        </span>
 
-        <div class="timeline-content">
+        <h3>${achievement.symbol} ${achievement.title}</h3>
 
-            <span class="timeline-date">
-                ${achievement.date}
-            </span>
-
-            <h3>${achievement.symbol} ${achievement.title}</h3>
-
-            <p>${achievement.description}</p>
-
-        </div>
+        <p>${achievement.description}</p>
+      </div>
     `;
 
-  timeline.appendChild(item);
-
-});
+    timeline.appendChild(item);
+  });
+}
 
 
 /* =========================================
@@ -156,21 +144,24 @@ achievements.forEach(achievement => {
 const menuToggle = document.getElementById("menu-toggle");
 const navLinks = document.getElementById("nav-links");
 
-menuToggle.addEventListener("click", () => {
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("show");
 
-  navLinks.classList.toggle("show");
-
-});
-
-document.querySelectorAll(".nav-links a").forEach(link => {
-
-  link.addEventListener("click", () => {
-
-    navLinks.classList.remove("show");
-
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.setAttribute(
+      "aria-label",
+      isOpen ? "Close navigation" : "Open navigation"
+    );
   });
 
-});
+  document.querySelectorAll(".nav-links a").forEach((link) => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("show");
+      menuToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+}
 
 
 /* =========================================
@@ -178,32 +169,20 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 ========================================= */
 
 const revealObserver = new IntersectionObserver((entries) => {
-
-  entries.forEach(entry => {
-
+  entries.forEach((entry) => {
     if (entry.isIntersecting) {
-
       entry.target.classList.add("visible");
-
       revealObserver.unobserve(entry.target);
-
     }
-
   });
-
 }, {
   threshold: 0.12
 });
 
-
 function observeRevealElements() {
-
-  document.querySelectorAll(".reveal:not(.visible)").forEach(element => {
-
+  document.querySelectorAll(".reveal:not(.visible)").forEach((element) => {
     revealObserver.observe(element);
-
   });
-
 }
 
 observeRevealElements();
@@ -216,55 +195,88 @@ observeRevealElements();
 const pageSections = document.querySelectorAll("main section");
 const navItems = document.querySelectorAll(".nav-links a");
 
-window.addEventListener("scroll", () => {
-
+function updateActiveNavigation() {
   let current = "home";
 
-  pageSections.forEach(section => {
-
+  pageSections.forEach((section) => {
     const sectionTop = section.offsetTop - 180;
 
     if (window.scrollY >= sectionTop) {
-
-      current = section.getAttribute("id");
-
+      current = section.id;
     }
-
   });
 
-  navItems.forEach(link => {
-
+  navItems.forEach((link) => {
     link.classList.remove("active");
 
     if (link.getAttribute("href") === `#${current}`) {
-
       link.classList.add("active");
-
     }
-
   });
+}
 
-});
+window.addEventListener("scroll", updateActiveNavigation);
+window.addEventListener("load", updateActiveNavigation);
 
 
 /* =========================================
    CURRENT YEAR
 ========================================= */
 
-document.getElementById("year").textContent = new Date().getFullYear();
+const yearElement = document.getElementById("year");
+
+if (yearElement) {
+  yearElement.textContent = new Date().getFullYear();
+}
+
+
+/* =========================================
+   PROFILE PICTURE CHECK
+========================================= */
+
+const profilePicture = document.getElementById("profile-photo");
+const photoPlaceholder = document.getElementById("photo-placeholder");
+
+function showProfilePicture() {
+  if (profilePicture && photoPlaceholder) {
+    photoPlaceholder.style.display = "none";
+    profilePicture.style.display = "block";
+  }
+}
+
+function showPhotoPlaceholder() {
+  if (profilePicture && photoPlaceholder) {
+    profilePicture.style.display = "none";
+    photoPlaceholder.style.display = "flex";
+
+    console.error(
+      "Picture not found. Make sure kate.jpg is in the same folder as index.html."
+    );
+  }
+}
+
+if (profilePicture) {
+  profilePicture.addEventListener("load", showProfilePicture);
+  profilePicture.addEventListener("error", showPhotoPlaceholder);
+
+  if (profilePicture.complete) {
+    if (profilePicture.naturalWidth > 0) {
+      showProfilePicture();
+    } else {
+      showPhotoPlaceholder();
+    }
+  }
+}
 
 
 /* =========================================
    LITTLE CREATURES
-   Add gentle random blinking and movement.
 ========================================= */
 
 const creatures = document.querySelectorAll(".creature");
 
 creatures.forEach((creature, index) => {
-
   creature.style.animationDelay = `${index * -5}s`;
-
 });
 
 
