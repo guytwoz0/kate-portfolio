@@ -4,437 +4,401 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#ffffff">
-
-  <title>Kate Loraine Olivar | Lumina Portfolio</title>
+  <title>Kate Loraine Olivar | Portfolio</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
 
-<!-- AMBIENT BACKGROUND -->
-<div class="ambient ambient-one"></div>
-<div class="ambient ambient-two"></div>
-<div class="ambient ambient-three"></div>
+  <!-- BACKGROUND -->
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+  <div class="grain"></div>
 
-<div class="grain"></div>
+  <!-- FLOATING CREATURES -->
+  <div class="creature creature-one"><span class="creature-eye"></span></div>
+  <div class="creature creature-two"><span class="creature-eye"></span></div>
+  <div class="creature creature-three"><span class="creature-eye"></span></div>
+  <div class="creature creature-four"><span class="creature-eye"></span></div>
+  <div class="creature creature-five"><span class="creature-eye"></span></div>
 
-<!-- TINY CREATURES -->
-<div class="creature creature-one">
-  <span class="creature-eye"></span>
-</div>
+  <!-- NAVIGATION -->
+  <header class="header">
+    <nav class="navbar">
 
-<div class="creature creature-two">
-  <span class="creature-eye"></span>
-</div>
+      <a href="#home" class="brand">
+        <span class="brand-symbol">K</span>
+        <span class="brand-name">KATE LORAINE <span class="brand-dot">.</span></span>
+      </a>
 
-<div class="creature creature-three">
-  <span class="creature-eye"></span>
-</div>
+      <button class="menu-toggle" id="menu-toggle"
+        aria-label="Open navigation"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-<div class="creature creature-four">
-  <span class="creature-eye"></span>
-</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact" class="nav-contact">Contact</a></li>
+      </ul>
 
-<div class="creature creature-five">
-  <span class="creature-eye"></span>
-</div>
+    </nav>
+  </header>
 
-<!-- NAVIGATION -->
-<header class="header">
-  <nav class="navbar">
+  <main>
 
-    <a href="#home" class="brand">
-      <span class="brand-symbol">K</span>
-      <span class="brand-name">KATE OLIVAR<span class="brand-dot">.</span></span>
-    </a>
+    <!-- HERO -->
+    <section class="section hero" id="home">
 
-    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">
-      <span></span>
-      <span></span>
-    </button>
+      <div class="hero-content reveal">
 
-    <ul class="nav-links" id="nav-links">
-      <li><a href="#home" class="active">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#achievements">Achievements</a></li>
-      <li><a href="#contact" class="nav-contact">Let's Talk ↗</a></li>
-    </ul>
-
-  </nav>
-</header>
-
-<main>
-
-  <!-- HERO -->
-  <section class="hero section" id="home">
-
-    <div class="hero-content">
-
-      <div class="availability">
-        <span class="availability-dot"></span>
-        WELCOME TO MY PORTFOLIO
-      </div>
-
-      <p class="hero-small">A LITTLE WORLD OF CREATIVITY & IDEAS</p>
-
-      <h1>
-        Hello, I'm
-        <span class="name-line">Kate Loraine</span>
-        <span class="surname">Olivar<span>.</span></span>
-      </h1>
-
-      <div class="role-line">
-        <span class="role-decoration"></span>
-        Mechatronics Student & Creative Builder
-      </div>
-
-      <p class="hero-description">
-        Welcome to my portfolio! Here I share my background,
-        skills, achievements, and experiences as I grow in
-        Mechatronics.
-      </p>
-
-      <div class="hero-actions">
-        <a href="#about" class="button-primary">
-          Explore My World
-          <span>↗</span>
-        </a>
-
-        <a href="#achievements" class="button-text">
-          Discover My Journey
-        </a>
-      </div>
-
-      <div class="hero-bottom">
-        <span>SCROLL TO EXPLORE</span>
-        <div class="scroll-line"></div>
-        <span>01 — 05</span>
-      </div>
-
-    </div>
-
-    <!-- HERO ART -->
-    <div class="hero-art">
-
-      <div class="orbit orbit-one"></div>
-      <div class="orbit orbit-two"></div>
-      <div class="orbit orbit-three"></div>
-
-      <div class="glow-orb orb-one"></div>
-      <div class="glow-orb orb-two"></div>
-
-      <div class="portrait-frame">
-
-        <div class="portrait-top">
-          <span>CREATIVE SOUL</span>
-          <span>✳</span>
+        <div class="availability">
+          <span class="availability-dot"></span>
+          AVAILABLE FOR OPPORTUNITIES
         </div>
 
-        <div class="portrait-image">
+        <p class="hero-small">HELLO, WELCOME TO MY PORTFOLIO</p>
 
-          <!-- REPLACE WITH YOUR PHOTO -->
-          <img src="images/kate.jpg"
-               alt="Kate Loraine Olivar"
-               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <h1>
+          KATE
+          <span class="name-line">Loraine</span>
+          <span class="surname">Olivar<span>.</span></span>
+        </h1>
 
-          <div class="portrait-placeholder">
-            <span>K</span>
-            <small>YOUR PHOTO HERE</small>
+        <div class="role-line">
+          <span class="role-decoration"></span>
+          STUDENT • CREATIVE • FUTURE PROFESSIONAL
+        </div>
+
+        <p class="hero-description">
+          Welcome to my personal space. I am someone who enjoys
+          learning, creating, exploring new ideas, and discovering
+          opportunities to grow both personally and professionally.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#about" class="button-primary">
+            Explore My World <span>↗</span>
+          </a>
+
+          <a href="#skills" class="button-text">
+            Discover My Skills
+          </a>
+        </div>
+
+        <div class="hero-bottom">
+          <span class="scroll-line"></span>
+          SCROLL TO EXPLORE
+        </div>
+
+      </div>
+
+      <!-- PROFILE PICTURE -->
+      <div class="hero-art reveal">
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+
+        <div class="glow-orb orb-one"></div>
+        <div class="glow-orb orb-two"></div>
+
+        <span class="sparkle sparkle-one">✧</span>
+        <span class="sparkle sparkle-two">✦</span>
+        <span class="sparkle sparkle-three">✧</span>
+
+        <div class="portrait-frame">
+
+          <div class="portrait-top">
+            <span>PERSONAL PROFILE</span>
+            <span>001</span>
+          </div>
+
+          <div class="portrait-image">
+            <img
+              src="./kate.jpg"
+              alt="Portrait of Kate Loraine Olivar"
+              id="profile-photo"
+            >
+
+            <div class="portrait-placeholder" id="photo-placeholder">
+              <span>K</span>
+              <small>YOUR PHOTO</small>
+            </div>
+          </div>
+
+          <div class="portrait-bottom">
+            <span>KATE LORAINE OLIVAR</span>
+            <span>✧</span>
           </div>
 
         </div>
 
-        <div class="portrait-bottom">
-          <span>KATE LORAINE OLIVAR</span>
-          <span>2026 ✦</span>
+        <div class="floating-label label-top">
+          <span class="label-icon">✧</span>
+          <div>
+            <small>PERSONALITY</small>
+            <strong>Creative Mind</strong>
+          </div>
+        </div>
+
+        <div class="floating-label label-bottom">
+          <span class="label-icon">♡</span>
+          <div>
+            <small>MY MINDSET</small>
+            <strong>Always Growing</strong>
+          </div>
+        </div>
+
+        <div class="portrait-caption">
+          <span>✦</span> A LITTLE PIECE OF ME <span>✦</span>
         </div>
 
       </div>
 
-      <div class="floating-label label-top">
-        <span class="label-icon">✧</span>
+      <div class="hero-index">PORTFOLIO / 2026</div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+
+      <div class="section-topline">
+        <span>01 / ABOUT ME</span>
+        <span>GET TO KNOW ME</span>
+      </div>
+
+      <div class="about-layout">
+
+        <div class="about-heading reveal">
+          <p class="eyebrow">A LITTLE INTRODUCTION</p>
+
+          <h2>
+            Behind the
+            <span>person.</span>
+          </h2>
+
+          <div class="about-decoration">✧</div>
+        </div>
+
+        <div class="about-description reveal">
+
+          <div class="about-quote">“</div>
+
+          <p class="about-main">
+            I believe that every experience is an opportunity
+            to learn something new and become a better version
+            of myself.
+          </p>
+
+          <p class="about-secondary">
+            I am Kate Loraine Olivar, a student who values creativity,
+            responsibility, and continuous improvement. I enjoy
+            exploring different interests, developing my abilities,
+            and taking on opportunities that help me grow.
+          </p>
+
+          <p class="about-secondary">
+            Through my experiences, I continue to discover my strengths,
+            build meaningful connections, and work toward my goals.
+          </p>
+
+          <div class="about-signature">
+            <span>Kate Loraine</span>
+            <small>ALWAYS LEARNING, ALWAYS GROWING</small>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="about-cards">
+
+        <article class="info-card featured-card reveal">
+          <span class="card-index">01</span>
+          <div class="info-symbol">✧</div>
+          <p class="info-label">MY PERSONALITY</p>
+          <h3>Creative</h3>
+          <p>I enjoy expressing ideas and exploring different ways to create.</p>
+          <span class="card-decoration">✦</span>
+        </article>
+
+        <article class="info-card reveal">
+          <span class="card-index">02</span>
+          <div class="info-symbol">♡</div>
+          <p class="info-label">MY VALUES</p>
+          <h3>Responsible</h3>
+          <p>I value commitment, teamwork, and doing my best in every task.</p>
+          <span class="card-decoration">✦</span>
+        </article>
+
+        <article class="info-card reveal">
+          <span class="card-index">03</span>
+          <div class="info-symbol">⌘</div>
+          <p class="info-label">MY MINDSET</p>
+          <h3>Growth</h3>
+          <p>I believe that learning never stops and improvement takes time.</p>
+          <span class="card-decoration">✦</span>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+
+      <div class="section-topline">
+        <span>02 / MY SKILLS</span>
+        <span>WHAT I CAN DO</span>
+      </div>
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">ABILITIES & STRENGTHS</p>
+        <h2>Things I <span>bring.</span></h2>
+        <p>
+          A collection of skills and abilities I have developed
+          through learning, experience, and practice.
+        </p>
+      </div>
+
+      <div class="skills-grid" id="skills-grid">
+        <!-- Skills are added by JavaScript -->
+      </div>
+
+      <div class="skills-footer">
+        <span>✧</span>
+        Always improving, one step at a time.
+        <span>✧</span>
+      </div>
+
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section achievements" id="achievements">
+
+      <div class="section-topline">
+        <span>03 / ACHIEVEMENTS</span>
+        <span>MILESTONES & EXPERIENCES</span>
+      </div>
+
+      <div class="achievement-heading reveal">
+
         <div>
-          <small>MY PHILOSOPHY</small>
-          <strong>Stay curious.</strong>
+          <p class="eyebrow">MY JOURNEY SO FAR</p>
+          <h2>
+            Little steps,
+            <span>big moments.</span>
+          </h2>
         </div>
+
+        <p class="achievement-intro">
+          Every achievement represents an experience,
+          a lesson, and a memory worth celebrating.
+        </p>
+
       </div>
 
-      <div class="floating-label label-bottom">
-        <span class="label-icon">♡</span>
-        <div>
-          <small>MY CREATIVE WORLD</small>
-          <strong>Always creating.</strong>
-        </div>
+      <div class="timeline" id="timeline">
+        <!-- Achievements are added by JavaScript -->
       </div>
 
-      <div class="sparkle sparkle-one">✦</div>
-      <div class="sparkle sparkle-two">✧</div>
-      <div class="sparkle sparkle-three">✳</div>
-
-      <div class="portrait-caption">
-        CREATIVITY <span>•</span> GROWTH <span>•</span> PURPOSE
+      <div class="achievement-note">
+        <span>✧</span>
+        More milestones are yet to come.
+        <span>✧</span>
       </div>
 
-    </div>
+    </section>
 
-    <div class="hero-index">EST. 2026 — PERSONAL PORTFOLIO</div>
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
 
-  </section>
+      <div class="contact-background-symbol">✧</div>
 
+      <div class="section-topline">
+        <span>04 / CONTACT</span>
+        <span>LET'S CONNECT</span>
+      </div>
 
-  <!-- ABOUT -->
-  <section class="about section" id="about">
+      <div class="contact-content reveal">
 
-    <div class="section-topline">
-      <span>01 / ABOUT</span>
-      <span>THE PERSON BEHIND THE IDEAS</span>
-    </div>
-
-    <div class="about-layout">
-
-      <div class="about-heading">
-        <p class="eyebrow">A STORY STILL UNFOLDING</p>
+        <p class="eyebrow">HAVE SOMETHING IN MIND?</p>
 
         <h2>
-          My world,
-          <br>
-          my <span>story.</span>
+          Say
+          <span>hello.</span>
         </h2>
 
-        <div class="about-decoration">✳</div>
+        <p class="contact-description">
+          Thank you for taking the time to explore my portfolio.
+          Feel free to reach out if you would like to connect,
+          collaborate, or simply have a conversation.
+        </p>
+
+        <a href="mailto:your-email@example.com" class="contact-main-button">
+          Send Me an Email <span>↗</span>
+        </a>
+
       </div>
 
-      <div class="about-content">
+      <div class="contact-details">
 
-        <span class="about-quote">“</span>
+        <a href="mailto:your-email@example.com" class="contact-item">
+          <span class="contact-item-icon">✉</span>
+          <div>
+            <small>EMAIL</small>
+            <strong>your-email@example.com</strong>
+          </div>
+          <span class="contact-arrow">↗</span>
+        </a>
 
-        <p class="about-main">
-          I am a BS Mechatronics student at CTU – Danao Campus
-          who is eager, focused, and determined to keep
-          learning and improving every day.
-        </p>
+        <div class="contact-item">
+          <span class="contact-item-icon">⌖</span>
+          <div>
+            <small>LOCATION</small>
+            <strong>Philippines</strong>
+          </div>
+        </div>
 
-        <p class="about-secondary">
-          I enjoy exploring ideas, developing practical
-          abilities, and discovering new ways to combine
-          creativity and technology. Every experience is
-          another opportunity to grow.
-        </p>
-
-        <div class="about-signature">
-          <span>Kate Loraine Olivar</span>
-          <small>STUDENT • DREAMER • CREATOR</small>
+        <div class="contact-item">
+          <span class="contact-item-icon">♡</span>
+          <div>
+            <small>STATUS</small>
+            <strong>Open to Learning</strong>
+          </div>
         </div>
 
       </div>
 
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="footer-brand">
+      K<span>.</span>
     </div>
 
-    <div class="about-cards">
+    <p>DESIGNED WITH CREATIVITY & PURPOSE</p>
 
-      <article class="info-card">
-        <span class="card-index">01</span>
-        <div class="info-symbol">⌁</div>
-        <p class="info-label">PURPOSE</p>
-        <h3>My Goals</h3>
-        <p>
-          Build strong engineering and technical skills,
-          achieve financial independence, and make my
-          family proud.
-        </p>
-        <span class="card-decoration">✧</span>
-      </article>
+    <span>© <span id="year"></span> KATE LORAINE OLIVAR</span>
 
-      <article class="info-card featured-card">
-        <span class="card-index">02</span>
-        <div class="info-symbol">♡</div>
-        <p class="info-label">PASSION</p>
-        <h3>My Interests</h3>
-        <p>
-          Drawing, basic 2D animation, creative project
-          making, table tennis, and picking up new skills
-          that keep me curious.
-        </p>
-        <span class="card-decoration">✦</span>
-      </article>
-
-      <article class="info-card">
-        <span class="card-index">03</span>
-        <div class="info-symbol">✳</div>
-        <p class="info-label">EDUCATION</p>
-        <h3>My Studies</h3>
-        <p>
-          Bachelor of Science in Mechatronics
-          at Cebu Technological University –
-          Danao Campus.
-        </p>
-        <span class="card-decoration">✧</span>
-      </article>
-
-    </div>
-
-  </section>
-
-
-  <!-- SKILLS -->
-  <section class="skills section" id="skills">
-
-    <div class="section-topline">
-      <span>02 / MY SKILLS</span>
-      <span>WHAT I CAN DO</span>
-    </div>
-
-    <div class="section-heading">
-      <p class="eyebrow">A COLLECTION OF MY ABILITIES</p>
-
-      <h2>
-        Little by little,
-        <br>
-        <span>growing every day.</span>
-      </h2>
-
-      <p>
-        Every skill starts with curiosity, practice,
-        and the courage to try something new.
-      </p>
-    </div>
-
-    <div class="skills-grid" id="skills-grid">
-      <!-- GENERATED BY JAVASCRIPT -->
-    </div>
-
-    <div class="skills-footer">
-      <span>✳</span>
-      <p>Learning is a journey, not a destination.</p>
-      <span>✳</span>
-    </div>
-
-  </section>
-
-
-  <!-- ACHIEVEMENTS -->
-  <section class="achievements section" id="achievements">
-
-    <div class="section-topline">
-      <span>03 / MY ACHIEVEMENTS</span>
-      <span>EVERY MILESTONE MATTERS</span>
-    </div>
-
-    <div class="achievement-heading">
-      <div>
-        <p class="eyebrow">A JOURNEY OF PROGRESS</p>
-        <h2>
-          Moments that
-          <br>
-          <span>made me.</span>
-        </h2>
-      </div>
-
-      <p class="achievement-intro">
-        Every achievement represents effort, courage,
-        dedication, and a little more growth.
-      </p>
-    </div>
-
-    <div class="timeline" id="timeline">
-      <!-- GENERATED BY JAVASCRIPT -->
-    </div>
-
-    <div class="achievement-note">
-      <span>✧</span>
-      <p>And this is only the beginning...</p>
-    </div>
-
-  </section>
-
-
-  <!-- CONTACT -->
-  <section class="contact section" id="contact">
-
-    <div class="contact-background-symbol">✳</div>
-
-    <div class="section-topline">
-      <span>04 / CONTACT</span>
-      <span>LET'S CONNECT</span>
-    </div>
-
-    <div class="contact-content">
-
-      <p class="eyebrow">HAVE SOMETHING IN MIND?</p>
-
-      <h2>
-        Let's talk<span>.</span>
-      </h2>
-
-      <p class="contact-description">
-        Feel free to reach out through the details below.
-        I'd love to connect, share ideas, and create new
-        opportunities.
-      </p>
-
-      <a href="mailto:olivarkateloraine@gmail.com"
-         class="contact-main-button">
-        Send me a message
-        <span>↗</span>
-      </a>
-
-    </div>
-
-    <div class="contact-details">
-
-      <a href="mailto:olivarkateloraine@gmail.com" class="contact-item">
-        <span class="contact-item-icon">✉</span>
-        <div>
-          <small>EMAIL ADDRESS</small>
-          <strong>olivarkateloraine@gmail.com</strong>
-        </div>
-        <span class="contact-arrow">↗</span>
-      </a>
-
-      <a href="tel:09813916817" class="contact-item">
-        <span class="contact-item-icon">⌕</span>
-        <div>
-          <small>PHONE NUMBER</small>
-          <strong>09813916817</strong>
-        </div>
-        <span class="contact-arrow">↗</span>
-      </a>
-
-      <div class="contact-item">
-        <span class="contact-item-icon">⌖</span>
-        <div>
-          <small>LOCATION</small>
-          <strong>Cabungahan, Danao City</strong>
-        </div>
-      </div>
-
-    </div>
-
-  </section>
-
-</main>
-
-
-<!-- FOOTER -->
-<footer class="footer">
-
-  <a href="#home" class="footer-brand">K<span>.</span>O</a>
-
-  <p>MADE WITH CREATIVITY, CURIOSITY & PURPOSE.</p>
-
-  <span>© <span id="year"></span> KATE LORAINE OLIVAR</span>
-
-</footer>
-
-<script src="script.js"></script>
+  </footer>
 
 </body>
 </html>
